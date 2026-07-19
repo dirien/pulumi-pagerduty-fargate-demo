@@ -1,0 +1,3 @@
+name: pagerduty-fargate-demo
+runtime: nodejs
+description: A Fargate payment worker whose failures page you, end to end, with Pulumi and PagerDuty
