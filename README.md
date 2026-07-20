@@ -83,10 +83,6 @@ Purging the dead-letter queue lets the alarm return to `OK`, and because the ala
 pulumi destroy
 ```
 
-## License
-
-Apache-2.0
-
 ## Reusable component
 
 The `OnCallService` bundle also ships as a Pulumi component package in [`oncall-component/`](./oncall-component/), published to the Pulumi IDP Private Registry. Consumers in the org add it with:
@@ -94,3 +90,7 @@ The `OnCallService` bundle also ships as a Pulumi component package in [`oncall-
 ```bash
 pulumi package add ediri/oncall-service
 ```
+
+## License
+
+Apache-2.0
