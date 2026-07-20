@@ -1,0 +1,16 @@
+{
+    "name": "oncall-service",
+    "version": "0.1.0",
+    "description": "A PagerDuty-backed on-call service with its AWS alerting plumbing, as a reusable Pulumi component",
+    "main": "index.ts",
+    "license": "Apache-2.0",
+    "dependencies": {
+        "@pulumi/aws": "^7.0.0",
+        "@pulumi/pagerduty": "^4.0.0",
+        "@pulumi/pulumi": "^3.150.0"
+    },
+    "devDependencies": {
+        "@types/node": "^24.0.0",
+        "typescript": "^5.0.0"
+    }
+}

@@ -1,5 +1,5 @@
-/node_modules/
-/bin/
+node_modules/
+bin/
 *.js
 *.js.map
 Pulumi.dev.yaml

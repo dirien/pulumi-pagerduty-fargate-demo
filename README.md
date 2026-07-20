@@ -86,3 +86,11 @@ pulumi destroy
 ## License
 
 Apache-2.0
+
+## Reusable component
+
+The `OnCallService` bundle also ships as a Pulumi component package in [`oncall-component/`](./oncall-component/), published to the Pulumi IDP Private Registry. Consumers in the org add it with:
+
+```bash
+pulumi package add ediri/oncall-service
+```
